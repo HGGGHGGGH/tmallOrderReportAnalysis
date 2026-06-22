@@ -2,7 +2,8 @@
 ## 通过excel和python对同一数据集进行分析
 数据集：tmall_order_report.csv  
 数据集基本信息：  
-![image.png](attachment:image.png)  
+ <img width="468" height="342" alt="image" src="https://github.com/user-attachments/assets/812027a2-f209-4bb9-9665-75fd01096752" />
+
 ### EXCLE进行分析
 第一步：导入数据  
 
